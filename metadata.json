@@ -1,0 +1,6 @@
+{
+  "name": "Privacy & Data Manager",
+  "description": "A high-fidelity privacy dashboard allowing users to manage data consent, download account history, and request data deletion under DPDP regulations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

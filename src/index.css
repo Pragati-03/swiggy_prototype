@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-surface-variant: #e2e2e2;
+  --color-on-tertiary-container: #0c4200;
+  --color-on-surface-variant: #574236;
+  --color-tertiary: #1b6d01;
+  --color-inverse-primary: #ffb689;
+  --color-on-secondary-fixed: #161b2d;
+  --color-error-container: #ffdad6;
+  --color-outline: #8b7264;
+  --color-primary-fixed: #ffdbc8;
+  --color-surface-dim: #dadada;
+  --color-surface-tint: #984800;
+  --color-on-error: #ffffff;
+  --color-inverse-surface: #2f3131;
+  --color-error: #ba1a1a;
+  --color-on-tertiary-fixed: #032100;
+  --color-on-tertiary-fixed-variant: #115300;
+  --color-surface-container-low: #f3f3f3;
+  --color-surface: #f9f9f9;
+  --color-on-background: #1a1c1c;
+  --color-surface-bright: #f9f9f9;
+  --color-on-secondary: #ffffff;
+  --color-tertiary-fixed: #a1f882;
+  --color-on-primary-fixed-variant: #733500;
+  --color-on-error-container: #93000a;
+  --color-inverse-on-surface: #f1f1f1;
+  --color-secondary-fixed: #dee1fa;
+  --color-primary-fixed-dim: #ffb689;
+  --color-secondary-container: #dbdef8;
+  --color-on-secondary-fixed-variant: #42465a;
+  --color-background: #f9f9f9;
+  --color-secondary: #5a5d73;
+  --color-on-primary: #ffffff;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-fixed-dim: #86db69;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-highest: #e2e2e2;
+  --color-primary: #984800;
+  --color-surface-container-high: #e8e8e8;
+  --color-on-primary-fixed: #311300;
+  --color-on-secondary-container: #5e6177;
+  --color-secondary-fixed-dim: #c2c5de;
+  --color-on-primary-container: #5e2a00;
+  --color-on-surface: #1a1c1c;
+  --color-tertiary-container: #63b549;
+  --color-primary-container: #fc8019;
+  --color-outline-variant: #dec1b0;
+  --color-surface-container: #eeeeee;
+
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #f3f4f6;
+  margin: 0;
+  padding: 0;
+}
+
+/* Custom scrollbar helper */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
